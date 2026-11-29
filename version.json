@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "files": [
   {
    "path": "fonts/barlow-condensed-latin-600-normal.woff2",
@@ -28,8 +28,8 @@
   },
   {
    "path": "game.js",
-   "sha256": "82f28f9ef63ce2d8d419bde6fb208983dcaf7e0637f05425af9b9be638f82805",
-   "size": 101641
+   "sha256": "1c329e994c20c3aae24aafe1c404bb2ae801dad6f56b6ee47d0ac1f3836dc26f",
+   "size": 118615
   },
   {
    "path": "index.html",
